@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REYSUME | Rey Emmanuel Adag</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<nav class="top-nav">
+    <div class="nav-container">
+        <a href="index.html" class="nav-logo">REYSUME</a>
+        <div class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="experience.html">Experience</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <i class="fas fa-bars"></i>
+        </button>
+    </div>
+</nav>
+
+<header class="hero-parallax">
+    <div class="hero-content">
+        <h1 id="typed-title"></h1>
+        <p>DIGITAL RESUME. BRIDGING CODE WITH CIRCUITRY</p>
+        <a href="#main-content" class="scroll-down-btn">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </div>
+</header>
+
+<main class="container" id="main-content">
+    <aside>
+        <div class="card profile-header">
+            <div class="profile-img-container">
+                <img src="adag.jpg" alt="Rey Emmanuel Adag" class="profile-img" id="profile-img">
+                <h2>Rey Emmanuel Adag</h2>
+                <p class="profile-title">Computer Engineer</p>
+            </div>
+            <div class="section-padding">
+                <div class="contact-info">
+                    <p><i class="fa fa-envelope"></i> reyemmanueladag25@gmail.com</p>
+                    <p><i class="fa fa-phone"></i> +63 967 093 0192</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card about-me-card">
+            <div class="section-padding">
+                <h3 class="section-title">About Me</h3>
+                <table class="about-table">
+                    <tr><td><strong>Age:</strong></td><td>21 years old</td></tr>
+                    <tr><td><strong>Location:</strong></td><td>Mandaue City, Cebu</td></tr>
+                    <tr><td><strong>Sex:</strong></td><td>Male</td></tr>
+                    <tr><td><strong>Nationality:</strong></td><td>Filipino</td></tr>
+                    <tr><td><strong>Religion:</strong></td><td>Roman Catholic</td></tr>
+                    <tr><td><strong>Status:</strong></td><td>Single</td></tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="card skills-card">
+            <div class="section-padding">
+                <h3 class="section-title">Technical Skills</h3>
+
+                <div class="skill-group">
+                    <h4 class="skill-subtitle">Programming</h4>
+                    <div class="tag-container">
+                        <span class="skill-tag" data-info="Systems-level language for embedded and hardware programming.">C++</span>
+                        <span class="skill-tag" data-info="General-purpose scripting and data analysis.">Python</span>
+                        <span class="skill-tag" data-info="Engineering computation and simulation.">MATLAB</span>
+                        <span class="skill-tag" data-info="Hardware description language for FPGA design.">Verilog</span>
+                        <span class="skill-tag" data-info="Low-level programming for Intel 8086 architecture.">Assembly (8086)</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h4 class="skill-subtitle">Hardware</h4>
+                    <div class="tag-container">
+                        <span class="skill-tag" data-info="Microcontroller platform for embedded projects.">Arduino</span>
+                        <span class="skill-tag" data-info="Single-board computer for Linux-based projects.">Raspberry Pi</span>
+                        <span class="skill-tag" data-info="ARM-based microcontroller for embedded systems.">STM32</span>
+                        <span class="skill-tag" data-info="Field-Programmable Gate Array for digital logic.">FPGA</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h4 class="skill-subtitle">Software</h4>
+                    <div class="tag-container">
+                        <span class="skill-tag" data-info="FPGA design and synthesis tool by Intel.">Quartus Prime</span>
+                        <span class="skill-tag" data-info="CAD software for technical drawings and design.">AutoCAD</span>
+                        <span class="skill-tag" data-info="Productivity suite for documents and presentations.">MS Office</span>
+                    </div>
+                </div>
+
+                <!-- Skill tooltip popup -->
+                <div id="skill-tooltip" class="skill-tooltip hidden"></div>
+            </div>
+        </div>
+    </aside>
+
+    <section>
+        <div class="card section-padding fade-in-section">
+            <h3 class="section-title">Professional Summary</h3>
+            <p>I am a Computer Engineering student passionate about building innovative solutions that combine software intelligence with hardware efficiency. I enjoy working on embedded systems and system design.</p>
+        </div>
+
+        <div class="card section-padding fade-in-section">
+            <h3 class="section-title">Education</h3>
+            <div class="edu-item">
+                <h4>University of San Carlos</h4>
+                <p><i class="fa fa-calendar"></i> 2023 - Present | BS Computer Engineering</p>
+                <p>Currently in the third year of the program.</p>
+            </div>
+            <div class="edu-item">
+                <h4>Cebu Mary Immaculate College</h4>
+                <p><i class="fa fa-calendar"></i> 2021 - 2023 | Senior High School (STEM)</p>
+                <p>Graduated with High Honors.</p>
+            </div>
+            <div class="edu-item no-margin">
+                <h4>Benedicto College</h4>
+                <p><i class="fa fa-calendar"></i> 2017 - 2021 | Junior High School</p>
+                <p>Graduated with Highest Honors.</p>
+            </div>
+        </div>
+
+        <div class="card leadership-card fade-in-section">
+            <div class="section-padding">
+                <h3 class="section-title">Leadership & Affiliations</h3>
+                <ul class="experience-list">
+                    <li>Active Member — CpE Council, University of San Carlos</li>
+                    <li>Workshop Organizer and Peer Mentor</li>
+                    <li>Former Officer — Supreme Student Government</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card honors-card fade-in-section">
+            <div class="section-padding">
+                <h3 class="section-title">Honors & Competitions</h3>
+                <ul class="experience-list">
+                    <li>3rd Runner Up — Regional Robotics Challenge</li>
+                    <li>MTAP Academic Excellence in Mathematics</li>
+                    <li>Divisional Spelling Bee Champion</li>
+                    <li>Leadership Award — Boy Scouts of the Philippines</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Back to top button -->
+        <button id="back-to-top" title="Back to top"><i class="fas fa-arrow-up"></i></button>
+    </section>
+</main>
+
+<footer id="contact">
+    <div class="social-links">
+        <a href="https://www.facebook.com/rey.emmanuel.adag/" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://github.com/coologic25" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://www.instagram.com/coologic_/" target="_blank"><i class="fab fa-instagram"></i></a>
+    </div>
+    <p>© 2026 REYSUME | Rey Emmanuel Adag</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

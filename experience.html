@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work Experience | REYSUME</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<nav class="top-nav">
+    <div class="nav-container">
+        <a href="index.html" class="nav-logo">REYSUME</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="experience.html" class="active">Experience</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <i class="fas fa-bars"></i>
+        </button>
+    </div>
+</nav>
+
+<main class="container" style="margin-top: 100px;">
+    <aside>
+        <div class="card section-padding">
+            <h3 class="section-title">Core Concepts</h3>
+            <div class="tag-container">
+                <span class="skill-tag">Data Structures & Algorithms</span>
+                <span class="skill-tag">Programming Logic</span>
+                <span class="skill-tag">Digital Circuits</span>
+                <span class="skill-tag">Embedded Systems</span>
+                <span class="skill-tag">Control Systems</span>
+                <span class="skill-tag">VHDL/Verilog Design</span>
+            </div>
+        </div>
+
+        <div class="card section-padding">
+            <h3 class="section-title">Languages</h3>
+            <div class="tag-container">
+                <span class="skill-tag">Tagalog</span>
+                <span class="skill-tag">Cebuano</span>
+                <span class="skill-tag">English</span>
+            </div>
+        </div>
+
+        <!-- Filter buttons for experience -->
+        <div class="card section-padding">
+            <h3 class="section-title">Filter Experience</h3>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="academic">Academic</button>
+                <button class="filter-btn" data-filter="professional">Professional</button>
+            </div>
+        </div>
+    </aside>
+
+    <section>
+        <!-- Academic Projects -->
+        <div class="card section-padding fade-in-section" data-category="academic">
+            <h3 class="section-title">Academic Projects</h3>
+
+            <div class="edu-item accordion-item">
+                <div class="accordion-header">
+                    <h4>Integrated Retro Arcade Game Suite</h4>
+                    <span class="accordion-icon"><i class="fas fa-chevron-down"></i></span>
+                </div>
+                <div class="accordion-body">
+                    <p><i class="fa fa-calendar"></i> 2024</p>
+                    <p>Developed a game engine hosting Pacman, Bomberman, and Space Invaders with AI pathfinding and state management.</p>
+                </div>
+            </div>
+
+            <div class="edu-item accordion-item">
+                <div class="accordion-header">
+                    <h4>Variable DC Power Supply Design</h4>
+                    <span class="accordion-icon"><i class="fas fa-chevron-down"></i></span>
+                </div>
+                <div class="accordion-body">
+                    <p><i class="fa fa-calendar"></i> 2025</p>
+                    <p>Built a regulated DC supply with rectification, filters, and voltage regulation.</p>
+                </div>
+            </div>
+
+            <div class="edu-item no-margin accordion-item">
+                <div class="accordion-header">
+                    <h4>Neem Leaf Extract Mosquito Repellent</h4>
+                    <span class="accordion-icon"><i class="fas fa-chevron-down"></i></span>
+                </div>
+                <div class="accordion-body">
+                    <p><i class="fa fa-calendar"></i> 2023</p>
+                    <p>Researched organic repellent using Azadirachta indica with coconut oil.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Professional Experience -->
+        <div class="card section-padding fade-in-section" data-category="professional">
+            <h3 class="section-title">Professional Experience</h3>
+
+            <div class="edu-item accordion-item">
+                <div class="accordion-header">
+                    <h4>Embedded Systems Intern</h4>
+                    <span class="accordion-icon"><i class="fas fa-chevron-down"></i></span>
+                </div>
+                <div class="accordion-body">
+                    <p><i class="fa fa-calendar"></i> 2025 - Present | Teradyne Philippines</p>
+                    <ul class="experience-list">
+                        <li>Assisted in developing firmware for automated urban farming sensors.</li>
+                        <li>Collaborated on circuit board prototyping and troubleshooting.</li>
+                        <li>Optimized sensor data transmission protocols for low-power IoT devices.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="edu-item accordion-item">
+                <div class="accordion-header">
+                    <h4>Laboratory Assistant</h4>
+                    <span class="accordion-icon"><i class="fas fa-chevron-down"></i></span>
+                </div>
+                <div class="accordion-body">
+                    <p><i class="fa fa-calendar"></i> 2024 - 2025 | University Tech Lab (USC)</p>
+                    <ul class="experience-list">
+                        <li>Managed inventory for microcontroller kits and electronic components.</li>
+                        <li>Provided technical support for students using AutoCAD and Quartus Prime.</li>
+                        <li>Maintained and calibrated oscilloscope and signal generator equipment.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="edu-item accordion-item">
+                <div class="accordion-header">
+                    <h4>Junior Firmware Developer (Project-Based)</h4>
+                    <span class="accordion-icon"><i class="fas fa-chevron-down"></i></span>
+                </div>
+                <div class="accordion-body">
+                    <p><i class="fa fa-calendar"></i> 2024 | Lear Corporation</p>
+                    <ul class="experience-list">
+                        <li>Developed C++ drivers for peripheral interfacing on STM32 microcontrollers.</li>
+                        <li>Implemented RTOS-based task scheduling for automotive electronic control units (ECUs).</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="edu-item accordion-item">
+                <div class="accordion-header">
+                    <h4>Technical Content Contributor</h4>
+                    <span class="accordion-icon"><i class="fas fa-chevron-down"></i></span>
+                </div>
+                <div class="accordion-body">
+                    <p><i class="fa fa-calendar"></i> 2023 - 2024 | Texas Instruments (Student Outreach)</p>
+                    <ul class="experience-list">
+                        <li>Authored tutorials on Verilog coding standards and FPGA implementation.</li>
+                        <li>Reviewed peer submissions for digital logic design projects.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="edu-item no-margin accordion-item">
+                <div class="accordion-header">
+                    <h4>PCB Design Consultant (Freelance)</h4>
+                    <span class="accordion-icon"><i class="fas fa-chevron-down"></i></span>
+                </div>
+                <div class="accordion-body">
+                    <p><i class="fa fa-calendar"></i> 2023 | Knowles Electronics</p>
+                    <ul class="experience-list">
+                        <li>Designed multi-layer PCB layouts for miniature acoustic sensors.</li>
+                        <li>Performed signal integrity analysis to minimize electromagnetic interference.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <button id="back-to-top" title="Back to top"><i class="fas fa-arrow-up"></i></button>
+    </section>
+</main>
+
+<footer id="contact">
+    <div class="social-links">
+        <a href="https://www.facebook.com/rey.emmanuel.adag/" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://github.com/coologic25" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://www.instagram.com/coologic_/" target="_blank"><i class="fab fa-instagram"></i></a>
+    </div>
+    <p>© 2026 REYSUME | Rey Emmanuel Adag</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
